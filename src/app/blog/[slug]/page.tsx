@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         title: `${title} | Blog Maplyo`,
         description: excerpt,
         keywords: post.seo_keywords,
+        alternates: { canonical: `/blog/${encodeURIComponent(slug)}` },
         openGraph: {
             title: title,
             description: excerpt,
