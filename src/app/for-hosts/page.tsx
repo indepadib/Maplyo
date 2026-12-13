@@ -3,6 +3,7 @@ import { SegmentLanding } from "@/components/landing/SegmentLanding";
 
 export const metadata: Metadata = {
   title: "Maplyo for Hosts",
+  alternates: { canonical: "/for-hosts" },
   description: "A simple digital guest experience for vacation rentals, apartments, villas and guest houses."
 };
 
